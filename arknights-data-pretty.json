@@ -1,7 +1,7 @@
 {
   "commitHashes": {
     "yostar": "57010cb5b2afea112cae57daa756b58676ba6850",
-    "cn": "9aeb1e8b025ba6719a299dd915161b92a989af3e"
+    "cn": "c9e02612fd2129653135c27b6e4409440caf14cf"
   },
   "operators": {
     "char_002_amiya": {
@@ -5158,12 +5158,12 @@
         },
         {
           "id": "uniequip_003_reed2",
-          "cnOnly": true,
+          "cnOnly": false,
           "typeName1": "INC",
           "type": "Y",
           "icon": "uniequip_003_reed2",
-          "description": "“……参考天灾信使传来的最新消息，纳斯尔纱的夏季航线已经重新规划——\n“啊，对了。”\n一直埋头，边听汇报边批复申请的人终于从文件堆中抬起头来。\n“在驶入新航线前，失修地块上的那些空屋子要怎么办呢？”\n\n涅梅丝走进办公室，手里抱着今天最新的报纸，里面有用塔拉语撰写的试发行报纸，也有依然用着维多利亚语的常规日报。正常来说，它们会被排列在书报架上，每日替换。这件事本不算她的工作，但自从拉芙希妮开始匿名向报社投稿，她就必须打起一万分的精神来对待这些轻飘飘的纸张。\n而今天，在走向书报架之前，她的脚步顿了顿：“那是什么？”\n注意到书记官的视线，拉芙希妮也把目光转到手肘边上。一个占去了办公桌三分之一空间的物件盘踞在那。\n“嗯，这是一个……‘模型屋’？至少送来的人是这样说的。”德拉克拨弄了一下模型地台上的装饰花。\n“哦，难道是为旧屋重建设计的？我还以为他们只是说说而已。”涅梅丝放下报纸走上前去，伸手在模型的“房顶”上摩挲，发现连瓦片都是一层一层叠上去的，“毕竟更要紧的是把那些破房子都修复到能住人的程度，美观上的考虑，应该是最后的事了。”\n“我明白。但这大概只是一种，希望？也许有天，所有塔拉人都能住上这样的房子。”似乎是想到了什么，一个小小的笑容出现在拉芙希妮脸上。\n涅梅丝也笑起来，又摇了摇头。\n“不，我想他们大概不只是这个意思。”说着，她用手推开其中一扇小窗，探进去，摸索了两下，最后抓住了什么东西似的，将手攥成拳收回来。\n\n“……空着总觉得有些浪费，不如建成福利院吧？为那些在战争中失去家庭，无人抚养的遗孤。我可以提供启动资金，从我个人名下——”\n“殿下。”\n“——对，还有我的工资，不是都放在公共福利基金里了吗？取出来就可以——”\n“拉芙希妮。”\n被喊到名字的人身躯颤抖了一下。\n“如果这是您所希望的，那我们都会成为您的助力。对于那些在战争中被留下的，无论是人，还是屋子……我们都会找到妥善的办法去进行安置的。\n“您不用总是一个人承担。”\n\n涅梅丝摊开手，里面是两把黄铜钥匙，和一张写着地址的纸条。她的笑容里带上了些许怀念。\n“曾经我也想，战争结束了，我们自然而然就能回到生活中了。和家人一起搬到一座新的房子里，也许就是个不错的开始。”\n拉芙希妮站起身来，想走到涅梅丝旁边，想说些什么。可说什么呢？提奥的事、库林的事，甚至姐姐……甚至爱布拉娜的事？她发现自己其实无从说起，因此只是沉默。\n红发的菲林伸手，执着地将钥匙递过去。\n“看来这些孩子对您也有同样的祝福，拉芙希妮殿下。所以，您还是收下它吧。\n“而且这个地址，就在新落成的福利院旁边呢。”",
-          "name": "“独属自己的一隅”",
+          "description": "'...The summer route of Na Saoirsí has been modified based on the latest news from the Catastrophe Messengers—\n'Ah, yes.'\nThe one listening to the reports while reviewing applications finally lifted her head from the mountain of papers.\n'What will happen to the abandoned houses on the derelict plate?'\n\nNemos walked into the office with the latest newspaper in hand. There were standard papers written in Victorian, as well as test printings of newspapers written in Taran. Under normal circumstances, they would be displayed on the newspaper rack and replaced daily. This was not usually her job, but she has had to give these fluttery papers her full attention ever since Loughshinny started writing into them anonymously.\nToday, she paused before the newspaper rack. 'What's that?'\nFollowing her secretary's gaze, Loughshinny found an object next to her elbow, taking up one-third of the desk.\n'A... model house? That's what the person who delivered it said, at least.' The Draco reached out to touch the ornamental flowers on the model platform.\n'Is this for the rebuilding of the old homes? I thought that was just lip service.' Nemos put down the newspaper and reached out to touch the model's roof, which had been recreated in meticulous detail, tile by tile. 'The important thing is to get those old houses up to inhabitable standard. Aesthetics are a secondary concern at best.'\n'I know. It's just an expression of hope, for the day that everyone in Tara can live in a house like this.' A small smile appeared on Loughshinny's face.\nNemos smiled too, then shook her head.\n'No, I think they meant more than that.' She pushed open one of the tiny windows, reached in to feel around, then pulled out her fist as if she had grabbed something from within.\n\n'It seems a waste to leave them abandoned... perhaps they could be used to house war orphans? I can provide the initial funds in my own name—'\n'Your Highness.'\n'And my salary, too. It's been put into a public fund, hasn't it? We can use that—\n'Loughshinny.'\nShe shook slightly at hearing her name called.\n'We're all willing to help if this is what you want. We'll find a place for everything the war has left behind... whether houses or people.\n'You don't need to shoulder everything yourself.'\n\nNemos opened her palm to reveal two brass keys and a piece of paper with an address written on it. There was nostalgia in her smile.\n'Once, I thought we'd go back to our old lives once the war ended. Or maybe I'd have a fresh start, and move into a new house with my family.'\nLoughshinny stood up. She wanted to go to Nemos's side and say something. But what should she say? Something about Theo? Culann? Or her sister, Eblana? She did not know where to start, so she remained silent.\nThe red-headed Feline put the key in Loughshinny's hand.\n'It seems the children want to give you the same blessing, Your Highness. You should accept it.\n'Besides, it's right next to the new orphanage.'",
+          "name": "'A Private Corner of One's Own'",
           "cost": [
             [
               {
@@ -12077,12 +12077,12 @@
         },
         {
           "id": "uniequip_003_blaze2",
-          "cnOnly": true,
+          "cnOnly": false,
           "typeName1": "PRI",
           "type": "Y",
           "icon": "uniequip_003_blaze2",
-          "description": "“‘没事’，但并不是真的无事发生。可能只是对方不介意，又或者其实这个人很介意，但选择不说。不说可能是因为和你太熟，怕伤害你的感情。也可能是因为和你不熟，不想和你多费口舌。\n“‘你看着办’，听起来是让你决定，但既可能是对方信任你的表现，也可能是一种漠视和嫌弃。如果是前者，那么其实你最终还是要以说这句话的人的意见为准，以此来表示感激和尊敬。如果是后者，那就更复杂了，你不光不能真的擅作主张，还得想清楚自己因为什么事而得罪了对方——\n“这真的太费脑子了！\n“和那些人比起来，沙漠里那种一生只叫一次的洞穴鼷兽都显得啰嗦了！”\n煌一把捏断了手中的笔，墨水溅了一身。她长叹一口气，在客房里翻找半天，也只找出了惊蛰为她准备的那一身天师风格的装束。\n“都怪麟青砚，事先不提醒我，害我在街上出丑不说，现在连和人沟通的小抄都得我自己写！”想到前两天在百灶大街上那一幕幕，煌不禁扶额长叹。\n“下次看见几个人在饭馆柜台前争吵推搡，我再也不会去把他们扭送到大理寺了！\n“下次有服务员笑眯眯问我茶泡得没味儿了要不要换一壶，我再也不会说‘好的’然后一直待到他们打烊了！\n“有什么话不能直说吗？！”煌越想越气，干脆把那张小抄连同笔记本一起扔到了客房角落里。\n……\n顾烛煌回到客房，最后检查了一遍行李，明天她就要离开百灶了。角落里被窗帘盖住的一个笔记本引起了她的注意。她捡了起来，想起了自己刚到百灶时的样子。\n“有什么话不能直说吗……”顾烛煌认真地想了想，“还真有。”\n她干脆从行李箱里找出笔，接着那张小纸条的最后一句，给当初的自己写了几句回信。\n“煌，在进入炎国这个陌生的故乡时，你难以避免地感到了担忧和害怕。但当你不再害怕，把自己真的当成这里的人之后，就会发现，其实直来直去也没问题。直率和勇气，在炎国同样是好的品质。\n“况且，有时候那些没说出口的话，反而更让人刻骨铭心。”",
-          "name": "沟通小助手",
+          "description": "'It's alright' does not always mean it is alright. Sometimes they just don't mind very much, or perhaps they DO mind, but choose not to say so, either because they know you well and don't want to hurt your feelings, or because they don't know you well and don't want to waste time dealing with you.\n'I'll leave it to you' can be a sign of trust, or of pure indifference if not outright scorn. In the former case, you must ultimately base your decisions on the opinions of whoever told you that, and express your gratitude and respect. The latter case is even more complicated: not only must you refrain from using your own judgment as you work, but you must also figure out what you did have offended them—\n'This is so complicated!\n'These people make desert cave musbeasts look talkative, and those things only cry once in their entire lives!'\nBlaze clenched her fist, shattering the pen she was holding and sending ink flying everywhere. She sighed and searched the room for a change of clothes, but found only the Tianshi-style outfit Leizi prepared for her.\n'This is all Lin Qingyan's fault for not giving me a heads-up. Not only did I embarrass myself in front of everyone, I even have to write my own cheat sheet for communicating with these people!' Blaze recalled the scene on the streets of Baizao a couple of days ago and sighed deeply, burying her face in her palms.\n'Fine! Next time, I won't send people shoving each other in front of a restaurant counter to the Judicial Review Office!\n'And the next time a waiter asks whether I want a fresh pot of tea while grinning from ear to ear, I won't say 'yes' and then wait until closing time!\n'Can't they just say it straight?!' Fuming, Blaze chucked her cheat sheet and notebook into a corner.\n......\nShe went back to her room and checked her luggage one last time. She was leaving Baizao the next day. A notebook under a curtain in a corner caught her attention. She picked it up and recalled how things were when she first arrived in Baizao.\n'Can't they just say it straight?' Sometimes you can't. Blaze knew that now.\nShe took out a pen from her luggage and wrote a reply to herself at the end of the note.\n'You were worried and scared when you first set foot in this unfamiliar homeland of yours. When you stop being afraid and start treating this place as home, you'll realize that, yes, you can absolutely be straight. Honesty and courage are virtues in Yan too.\n'Besides, sometimes it's the words left unsaid that leave the deepest impression.'",
+          "name": "Communication Helper",
           "cost": [
             [
               {
@@ -25702,7 +25702,7 @@
           "typeName1": "BEA",
           "type": "X",
           "icon": "uniequip_002_myrtle",
-          "description": "MISSING\nDiscovered extremely important treasure missing while tidying vault. If anyone finds it, would appreciate it returned to me. THANK YOU.\nCONTACT: Myrtle\n(A handwritten addendum follows.)\nDurin says this doesn't actually tell anyone what I lost, so I should add some details about the treasure.\nDESCRIPTION: Tiny, thin card, my name written on it, usually kept in a beautiful card holder. Best thing I ever got on the surface.\n(Handwriting changes color at this point.)\nHow can no one have seen my treasure or my vault? Impossible! But Durin says I have to write about it.\nEvery child of First Avenue keeps a vault where they stow their valuables away. For example, a door bolt you can use as a gun. (The evil neighbors on the commercial street started copying that, the scoundrels.) As Generalissimo of First Avenue and Third Commercial, my collection was naturally the richest, enough to move anyone who saw it, not to mention the fine collection from the surface...\nDurin stole my pen just now. Said I write too much about nothing and to get to the point. Who cares about her! Why isn't she asleep yet?\nEXAMPLE FROM COLLECTION: Tablecloth that never ever gets dirty (my first treasure). Apparently made of materials my dad invented. Paint and draw all you want and it stays clean. Mysterious! I had to listen to my dad go on forever before I understood how it worked. It looks a lot like a flag, so I decided I would campaign everywhere with it. People back home teased me about it, but it stands witness to my great journey as Generalissimo. I didn't think twice before taking it with me to the surface.\nMy lost treasure is about on par with that tablecloth.\n(Newer handwriting follows, ink still wet.)\nIt's not about the apple! Yes, the apple is a treasure too, but I didn't lose it, I loaned it to Engineering!\nADDITIONAL SUPPLEMENT! The missing treasure was the first thing I obtained when I came aboard, and the operators said it marked me as a member of Rhodes Island. I didn't put any stock in it at first, but came to find that that's just how great Rhodes is: there are new things all over, the operators are wonderful and listen to what I have to say and trust my talent as a generalissimo, and I can be of help to everyone too. And most importantly, nobody laughs at my flag, and the Doctor loves it!\nI'm very happy at Rhodes Island, and that thing has become important to me, and now a treasure.\nI hope that finally clear things up.\n......\n'Myrtle, would that treasure you lost happen to be your... work ID?'\n'That does ring a bell or three... oooohhh, I remember! Yes, that's it!'\n'Um... isn't it right there on your chest, then?'\n'Huh?!'",
+          "description": "MISSING\nDiscovered extremely important treasure missing while tidying vault. If anyone finds it, would appreciate it returned to me. THANK YOU.\nCONTACT: Myrtle\n(A handwritten addendum follows.)\nDurin says this doesn't actually tell anyone what I lost, so I should add some details about the treasure.\nDESCRIPTION: Tiny, thin card, my name written on it, usually kept in a beautiful card holder. Best thing I ever got on the surface.\n(Handwriting changes color at this point.)\nHow can no one have seen my treasure or my vault? Impossible! But Durin says I have to write about it.\nEvery child of First Avenue keeps a vault where they stow their valuables away. For example, a door bolt you can use as a gun. (The evil neighbors on the commercial street started copying that, the scoundrels.) As Generalissimo of First Avenue and three commercial streets, my collection was naturally the richest, enough to move anyone who saw it, not to mention the fine collection from the surface...\nDurin stole my pen just now. Said I write too much about nothing and to get to the point. Who cares about her! Why isn't she asleep yet?\nEXAMPLE FROM COLLECTION: Tablecloth that never ever gets dirty (my first treasure). Apparently made of materials my dad invented. Paint and draw all you want and it stays clean. Mysterious! I had to listen to my dad go on forever before I understood how it worked. It looks a lot like a flag, so I decided I would campaign everywhere with it. People back home teased me about it, but it stands witness to my great journey as Generalissimo. I didn't think twice before taking it with me to the surface.\nMy lost treasure is about on par with that tablecloth.\n(Newer handwriting follows, ink still wet.)\nIt's not about the apple! Yes, the apple is a treasure too, but I didn't lose it, I loaned it to Engineering!\nADDITIONAL SUPPLEMENT! The missing treasure was the first thing I obtained when I came aboard, and the operators said it marked me as a member of Rhodes Island. I didn't put any stock in it at first, but came to find that that's just how great Rhodes is: there are new things all over, the operators are wonderful and listen to what I have to say and trust my talent as a generalissimo, and I can be of help to everyone too. And most importantly, nobody laughs at my flag, and the Doctor loves it!\nI'm very happy at Rhodes Island, and that thing has become important to me, and now a treasure.\nI hope that finally clear things up.\n......\n'Myrtle, would that treasure you lost happen to be your... work ID?'\n'That does ring a bell or three... oooohhh, I remember! Yes, that's it!'\n'Um... isn't it right there on your chest, then?'\n'Huh?!'",
           "name": "Private Collections",
           "cost": [
             [
@@ -53775,7 +53775,7 @@
           "typeName1": "INS",
           "type": "X",
           "icon": "uniequip_002_swire",
-          "description": "Swire, Senior Superintendent of the Lungmen Police Department, is off work today, so, just as always, she goes shopping at Paci Plaza.\nAfter a six-hour shopping spree across the entire mall, she is just getting ready to go home with eight big bags in her hands and a big smile on her face. That is, until she turns the corner to a Swire branded lipstick counter.\n'The usual. Five #38 Bullets. Thanks,' Swire masterfully asks the salesperson for her favorite lipstick.\nThe #38 Bullet has been her lipstick of choice for the past ten years. Naturally, the price is of no concern to her.\n'Of course, Miss Swire. Right away,' says the salesperson, who seems to be familiar with this process herself. She asks a coworker to take over at the counter and disappears into the storeroom to look for the lipsticks the princess personally requested. Before long, she returns with a wooden carton and hands it over to Swire.\n'Please confirm this is the correct amount.'\nWithout opening the box to check its contents, Swire merely acknowledges the salesperson and looks down to fish for something in her handbag.\nAfter a good while, she takes out a mini bag. To everyone else, this probably looks more like a petite handbag.\nShe unbuckles her bag, revealing five black velvet slots inside.\nIn each of those slots is a used up #38 Bullet lipstick.\nSwire removes her used lipsticks and places them on the counter before inserting four of her newly purchased lipsticks in the slots, with the fifth one going into her pocket instead.\nWhen she notices Swire placing her bags back on her shoulders again, the salesperson's heart begins to race.\n'Miss, would you like someone to help carry your bags?'\n'Oh? No need. They are hardly heavy at all.'\n'Frightfully sorry, but are you sure...?'\n'Yes, I'm sure,' Swire answers as she walks away from the counter. It seems she really needs no help with her bags.\nShe may not need any help, but there are others who need hers.\nNot a moment after she steps out of the shopping mall's front doors, Swire hears a loud scream for help. She turns to the scream's direction to find a thief dashing away with a woman's handbag in his hands.\nIt so happens she is running right toward a superintendent of the L.G.D.\n'What a coincidence,' Swire thinks to herself.\nBy chance, she does not have her flail with her.\nIt so happens she just bought new lipstick today.\nWhat's more, there is one right in her pocket right now.\nShe decides to teach the thief a lesson he will never forget.\nSwire sets her shopping bags down, takes out her lipstick and removes the cap, breaking the seal, and waits for the thief to come closer.\nA few seconds later, everyone in the vicinity hears a thud, followed by the thief's wail as he stumbles to the ground under the L.G.D. patrol officer's roar.\n\nSeveral minutes later...\n'Good work, Missy. You're off duty, and you still caught a thief for us.' Hoshiguma, here to oversee the arrest of the thief, forces a smile as she greets Swire, the brave good Samaritan.\nNormally, Swire would personally take the man in herself for interrogation.\nHowever, she has the day off. This case isn't hers to deal with.\n'This fellow has got to have some real rotten luck to run into me today.'\n'It's not every day someone bumps into an off duty inspector when they go to snatch something.'\n'Hmph, whatever. You take him in. I'm going home. I'll deal with the case tomorrow.'\n'If you say so, Missy.'\n'Before you go, I have a question for you.'\n'What is it?'\nSwire turns around to find Hoshiguma writing something on her case report.\n'What should I write for how the suspect was taken down?'\nSwire can tell that Hoshiguma is asking for her opinion.\n'Just write down that it was lipstick. There is no need to pull punches for someone like him.'\n'Ahaha, okay then,' says Hoshiguma as she cheerfully scribbles on her report, 'The suspect was taken down by lipstick.'\n'I don't even want to head straight home anymore. Why don't you hurry and finish up with work? We'll get dinner together.'\n'Would you like me to escort you home and carry your bags for you, Missy? Haha.'\n'Oh, enough questions. Hurry up already.'\n'Okay, give me a second. I'll give the report to somebody else, then we can get dinner.'\n'Be sure to tell me how amazing this lipstick of yours is.'\n'Certainly.'\n\n'Why don't you carry my bags for me now? My hands are getting sore.'\n'Okay, okay. Be right with you.",
+          "description": "Swire, Senior Superintendent of the Lungmen Police Department, is off work today, so, just as always, she goes shopping at Paci Plaza.\nAfter a six-hour shopping spree across the entire mall, she is just getting ready to go home with eight big bags in her hands and a big smile on her face. That is, until she turns the corner to a Swire branded lipstick counter.\n'The usual. Five #38 Bullets. Thanks,' Swire masterfully asks the salesperson for her favorite lipstick.\nThe #38 Bullet has been her lipstick of choice for the past ten years. Naturally, the price is of no concern to her.\n'Of course, Miss Swire. Right away,' says the salesperson, who seems to be familiar with this process herself. She asks a coworker to take over at the counter and disappears into the storeroom to look for the lipsticks the princess personally requested. Before long, she returns with a wooden carton and hands it over to Swire.\n'Please confirm this is the correct amount.'\nWithout opening the box to check its contents, Swire merely acknowledges the salesperson and looks down to fish for something in her handbag.\nAfter a good while, she takes out a mini bag. To everyone else, this probably looks more like a petite handbag.\nShe unbuckles her bag, revealing five black velvet slots inside.\nIn each of those slots is a used up #38 Bullet lipstick.\nSwire removes her used lipsticks and places them on the counter before inserting four of her newly purchased lipsticks in the slots, with the fifth one going into her pocket instead.\nWhen she notices Swire placing her bags back on her shoulders again, the salesperson's heart begins to race.\n'Miss, would you like someone to help carry your bags?'\n'Oh? No need. They are hardly heavy at all.'\n'Frightfully sorry, but are you sure...?'\n'Yes, I'm sure,' Swire answers as she walks away from the counter. It seems she really needs no help with her bags.\nShe may not need any help, but there are others who need hers.\nNot a moment after she steps out of the shopping mall's front doors, Swire hears a loud scream for help. She turns to the scream's direction to find a thief dashing away with a woman's handbag in his hands.\nIt so happens she is running right toward a superintendent of the L.G.D.\n'What a coincidence,' Swire thinks to herself.\nBy chance, she does not have her flail with her.\nIt so happens she just bought new lipstick today.\nWhat's more, there is one right in her pocket right now.\nShe decides to teach the thief a lesson he will never forget.\nSwire sets her shopping bags down, takes out her lipstick and removes the cap, breaking the seal, and waits for the thief to come closer.\nA few seconds later, everyone in the vicinity hears a thud, followed by the thief's wail as he stumbles to the ground under the L.G.D. patrol officer's roar.\n\nSeveral minutes later...\n'Good work, Missy. You're off duty, and you still caught a thief for us.' Hoshiguma, here to oversee the arrest of the thief, forces a smile as she greets Swire, the brave good Samaritan.\nNormally, Swire would personally take the man in herself for interrogation.\nHowever, she has the day off. This case isn't hers to deal with.\n'This fellow has got to have some real rotten luck to run into me today.'\n'It's not every day someone bumps into an off duty inspector when they go to snatch something.'\n'Hmph, whatever. You take him in. I'm going home. I'll deal with the case tomorrow.'\n'If you say so, Missy.'\n'Before you go, I have a question for you.'\n'What is it?'\nSwire turns around to find Hoshiguma writing something on her case report.\n'What should I write for how the suspect was taken down?'\nSwire can tell that Hoshiguma is asking for her opinion.\n'Just write down that it was lipstick. There is no need to pull punches for someone like him.'\n'Ahaha, okay then,' says Hoshiguma as she cheerfully scribbles on her report, 'The suspect was taken down by lipstick.'\n'I don't even want to head straight home anymore. Why don't you hurry and finish up with work? We'll get dinner together.'\n'Would you like me to escort you home and carry your bags for you, Missy? Haha.'\n'Oh, enough questions. Hurry up already.'\n'Okay, give me a second. I'll give the report to somebody else, then we can get dinner.'\n'Be sure to tell me how amazing this lipstick of yours is.'\n'Certainly.'\n......\n'Why don't you carry my bags for me now? My hands are getting sore.'\n'Okay, okay. Be right with you.",
           "name": "Self-defense Lipstick",
           "cost": [
             [
@@ -77189,7 +77189,7 @@
           "typeName1": "INC",
           "type": "X",
           "icon": "uniequip_002_titi",
-          "description": "Returning to Menat-Ha'mait from Trimounts takes at least three months. She could hitchhike with mercenary caravans in Columbia, but the journey home got harder once outside the country. Only after wasting several days at a border town does she finally find a caravan headed the right way back.\nTiti makes friends with the caravan leader in just a few days, a dark-skinned Liberi called Inam. She is quite curious about Titi's solo journey, as well as her past experiences.\n'A Sargonian going to Columbia to study is rare enough, but for such a niche major? And now you're even headed home? Why?'\n'Well, I did get scouted by a few Columbian museums after I graduated, but... I still feel 'Sargonian'. Besides, all my best friends are back home.'\n'But you haven't seen them in years, have you?'\n'We grew up together. We would play pranks on each other, but also help each other sneak out to play. They've kept in touch with me during my time in Columbia too. I know Pepe's an archaeologist now, leading a dig in the south, while Anat's life has probably been arranged by her father, but I'm sure she'll break free from that and do what she really wants—she's always talked about traveling the land and seeing what's outside Sargon.'\n'So everyone has a goal in mind.'\n'Well, <i>they</i> do. As for me, my family likes to say my heart's as fickle as the sands, easily swayed by a gust of wind. I went to study in Columbia on a whim, but to be honest...'\nTiti can still remember the night of her father's funeral. Her mother went to rest once all the guests were gone, leaving her alone in her father's study. The chair he used to occupy was now empty, and she realized for the first time how scary the bookshelves she used to take lightly were. Every shelf was crammed with tomes, as if they could burst free at any moment and crash down on her bewildered self.\nAt that moment, she heard a familiar knocking sound from the window. A secret code used with her friends.\nThen, Pepe nimbly opened the window and climbed into the study with Anat in tow. With a surprised expression, Titi recalled her mother bidding farewell to them earlier, along with their parents.\n'Titi... you didn't eat much earlier, did you? We got you some food.' Anat took out two pieces of sun bread, handing one each to Titi and Pepe. 'You have one too.'\nThe sun bread was filled with Titi's favorite orange flavor, and reminded her of her empty stomach. When she finally took her first bite, Pepe seemed to heave a sigh of relief, and took a bite from her own as well, although she immediately grimaced.\n'Anat, you jerk! What did you stuff into mine?!'\nAnat smiled shyly. The two began to squabble with exaggerated, almost theatrical movements. Titi could see they were clearly acting it out. Amidst their laughter and playful antics, a warmth seeped back into the study.\n'I think... I can help them realize their own dreams first. Then I'll figure out what I want to do myself.'",
+          "description": "Returning to Menat-Ha'mait from Trimounts takes at least three months. She could hitchhike with mercenary caravans in Columbia, but the journey home got harder once outside the country. Only after wasting several days at a border town does she finally find a caravan headed the right way back.\nTiti makes friends with the caravan leader in just a few days, a dark-skinned Liberi called Inam. She is quite curious about Titi's solo journey, as well as her past experiences.\n'A Sargonian going to Columbia to study is rare enough, but for such a niche major? And now you're even headed home? Why?'\n'Well, I did get scouted by a few Columbian museums after I graduated, but... I still feel 'Sargonian'. Besides, all my best friends are back home.'\n'But you haven't seen them in years, have you?'\n'We grew up together. We would play pranks on each other, but also help each other sneak out to play. They've kept in touch with me during my time in Columbia too. I know Pepe's an archaeologist now, leading a dig in the south, while Anat's life has probably been arranged by her father, but I'm sure she'll break free from that and do what she really wants—she's always talked about traveling the land and seeing what's outside Sargon.'\n'So everyone has a goal in mind.'\n'Well, they do. As for me, my family likes to say my heart's as fickle as the sands, easily swayed by a gust of wind. I went to study in Columbia on a whim, but to be honest...'\nTiti can still remember the night of her father's funeral. Her mother went to rest once all the guests were gone, leaving her alone in her father's study. The chair he used to occupy was now empty, and she realized for the first time how scary the bookshelves she used to take lightly were. Every shelf was crammed with tomes, as if they could burst free at any moment and crash down on her bewildered self.\nAt that moment, she heard a familiar knocking sound from the window. A secret code used with her friends.\nThen, Pepe nimbly opened the window and climbed into the study with Anat in tow. With a surprised expression, Titi recalled her mother bidding farewell to them earlier, along with their parents.\n'Titi... you didn't eat much earlier, did you? We got you some food.' Anat took out two pieces of sun bread, handing one each to Titi and Pepe. 'You have one too.'\nThe sun bread was filled with Titi's favorite orange flavor, and reminded her of her empty stomach. When she finally took her first bite, Pepe seemed to heave a sigh of relief, and took a bite from her own as well, although she immediately grimaced.\n'Anat, you jerk! What did you stuff into mine?!'\nAnat smiled shyly. The two began to squabble with exaggerated, almost theatrical movements. Titi could see they were clearly acting it out. Amidst their laughter and playful antics, a warmth seeped back into the study.\n'I think... I can help them realize their own dreams first. Then I'll figure out what I want to do myself.'",
           "name": "Gifts from Columbia",
           "cost": [
             [
@@ -108812,7 +108812,7 @@
       ]
     },
     "char_4229_aphris": {
-      "cnOnly": true,
+      "cnOnly": false,
       "name": "Aphrissa",
       "profession": "Caster",
       "rarity": "TIER_6",
@@ -108930,7 +108930,7 @@
         {
           "id": "skchr_aphris_1",
           "icon": "skchr_aphris_1",
-          "name": "连续映射",
+          "name": "Continuous Mapping",
           "masteryCosts": [
             [
               {
@@ -108979,7 +108979,7 @@
         {
           "id": "skchr_aphris_2",
           "icon": "skchr_aphris_2",
-          "name": "临界瞬爆",
+          "name": "Prompt Criticality",
           "masteryCosts": [
             [
               {
@@ -109028,7 +109028,7 @@
         {
           "id": "skchr_aphris_3",
           "icon": "skchr_aphris_3",
-          "name": "混沌的本质",
+          "name": "The Essence of Chaos",
           "masteryCosts": [
             [
               {
@@ -109078,12 +109078,12 @@
       "modules": [
         {
           "id": "uniequip_002_aphris",
-          "cnOnly": true,
+          "cnOnly": false,
           "typeName1": "BLA",
           "type": "Y",
           "icon": "uniequip_002_aphris",
-          "description": "洛伦茨前几周交出的无人机源石电路改进方案已经化为现实，并且毫无悬念地在多项参数指标上都取得了相当亮眼的成绩。\n这本不会是一个十三岁的孩子参与的课题，但在特科马这样一个地方，那些父母是研究员的孩子们很难找到什么比学习更有趣的事情来做，而研究员中也有不少希望能够担任一些不用每天和疾病与死亡打交道的职务。尽管心理咨询团队努力提出了各种关于丰富娱乐活动的建议，试图让这里的生活变得更轻松舒适一些，但在一座“专注于医疗服务”的小镇中，还是难免会有种如果嬉闹过头就会像犯了错一样的压抑氛围。\n于是只要有学生愿意学，教师就敢教。这种与标准的教学模式迥然不同的授课方式，在特科马其实并不新鲜，出现在高等教育院校中的稚嫩面孔也不止洛伦茨一个。更何况，她是“那位罗伯特”的孩子。\n“不过，教授，我不太明白。”洛伦茨若有所思地看着无人机的飞行轨迹，“您说不应该用我的源石技艺实时直接干涉源石芯片来实现优化，所以我花了一年多学习如何用源石电路达成近似的效果。”\n“是的，因为独属于你的源石技艺自然难以像源石电路一样被量产，无法成为可以被广泛应用的成熟技术。”\n“但是我发现您错了，我们都搞错了。这并不是一个足够好的课题。”洛伦茨露出了由衷的，一名孩童对自己的杰作会有的笑容，而这却让教授感到有些不适，“作为对照，我也尝试了用源石技艺在若干颗源石中分别写下部分运算逻辑。在接入电路并添加反相器进行调试之后，我认为其几乎可以等效为对源石技艺的模仿。”\n“或许的确如此……可你不该这样做的。源石技艺仍旧有许多我们尚未探明的地方，这样的操作真的很危险。”\n“是的，源石技艺就像一个黑盒，我们似乎能在不知道原理的情况下调用能量做到我们想要做到的事。所以在经过这一年多的学习之后，我更加确信，源石能够在一定程度上接收并实现我们的意愿，无论我们自身是否掌握足够多的关于实现其过程的知识。”\n“你把源石当成一种原理不明的许愿机器，这不是对待科学时该有的严谨看法。”\n“所以，我的假设是，源石干涉物质或能量时与其接收指令时依赖的介质一样，既非波，也非粒子，其性质就像是幽灵，或者说‘信息’。这也就解释了为何我们观测不到源石在使用时有明显的质量与能量的变化。我想我不会是第一个提出这种假说的人，但您不认为这才是这个时代真正有价值的课题吗？”\n“……你早在来上我的课之前就已经有这种假设了，对吗？”\n“是的。那是我第一次摆弄源石相机，在取景器中看到已故的父亲时。”\n“我很抱歉。”\n“不，教授，那不是对待科学时该有的严谨看法。”少女的神色没有任何变化，“我很高兴自己的猜想得到了初步验证，并且愿意在这条路上走得更远。”",
-          "name": "第三相态",
+          "description": "The drone circuit upgrade plan that Toni Lorenz submitted a few weeks ago had already become reality, scoring well in numerous benchmarks.\nThis was not the sort of project that a 13 year-old would normally take part in, but in a place like Tecoma, the children of researchers had few things better to do than study, while the researchers were eager for any chance to distract themselves from the sickness and death they normally worked with. Though the counseling team tried their best to make life there more comfortable by proposing new entertainment and events, as a town focused on providing 'medical services' it inevitably developed a culture that treated playing around as a vice.\nAs such, the teachers were willing to teach whatever the student wanted to learn. Such non-traditional instruction was not particularly unusual in Tecoma, and Toni was not the only young face receiving an advanced education. Besides, she was Robert's daughter.\n'I don't quite understand, professor.' Toni looked lost in thought as she gazed at the drone's flight trail. 'You said I should avoid trying to optimize the Originium chip through real-time interference using Arts, and so I would have to spend an entire year studying how to get the same result with Originium circuits.'\n'Yes, because unlike Originium circuits, your idiosyncratic Arts cannot be mass-produced. It's unsuitable for widespread use.'\n'But I discovered you were wrong. We were both wrong. What you had me read up on was wholly inadequate.' Toni smiled as a child would smile at a project well done, but it made the professor feel uncomfortable for some reason. 'As a comparison, I attempted to etch a partial computing logic into a few pieces of Originium using Arts. When connected to a circuit and tested with an inverter, I found that it was virtually equivalent to an emulation of my Originium Arts.'\n'That may be true, but... it was reckless. There is so much about Originium Arts that we don't yet understand. What you're doing is dangerous.'\n'I agree. Originium Arts are like a black box. Yet we can draw out energy and achieve what we want without understanding how it works. After studying it for a year, I've become even more convinced that Originium is able to respond to our wishes to some extent, regardless of whether we have sufficient knowledge of the process.'\n'You're treating Originium as a wishing machine that works by unknown principles. That lacks the rigor we should be approaching science with.'\n'My hypothesis is that the medium by which Originium interacts with matter or energy is the same one it uses to accept commands. It is neither a particle nor a wave, but closer to a ghost in nature. Or should I say, 'information'. This would explain why we don't observe any change in the mass or energy of the Originium when we use it. I'm sure I'm not the first person to raise this hypothesis. Don't you think it's a topic that is truly worth studying?'\n'...You've had that hypothesis since before you took your first lesson with me, haven't you?'\n'Yes. It came to me the first time I looked through the viewfinder of an Originium camera and saw my late father in it.'\n'...I'm sorry.'\n'No professor, that lacks the rigor we should be approaching science with.' The girl's expression did not change in the slightest. 'I'm glad that my hypothesis has been preliminarily confirmed, and I am eager to pursue it further.'",
+          "name": "The Third Phase",
           "cost": [
             [
               {
@@ -110347,7 +110347,7 @@
       ]
     },
     "char_4234_pedro": {
-      "cnOnly": true,
+      "cnOnly": false,
       "name": "Pedro",
       "profession": "Supporter",
       "rarity": "TIER_5",
@@ -110457,7 +110457,7 @@
         {
           "id": "skchr_pedro_1",
           "icon": "skchr_pedro_1",
-          "name": "标记射击",
+          "name": "Marker Bolt",
           "masteryCosts": [
             [
               {
@@ -110506,7 +110506,7 @@
         {
           "id": "skchr_pedro_2",
           "icon": "skchr_pedro_2",
-          "name": "交替撤离",
+          "name": "Staggered Evacuation",
           "masteryCosts": [
             [
               {
@@ -126919,6 +126919,26 @@
       "itemType": "MATERIAL",
       "stageDropList": [
         {
+          "stageId": "act21mini_01",
+          "occPer": "USUAL"
+        },
+        {
+          "stageId": "act21mini_02",
+          "occPer": "USUAL"
+        },
+        {
+          "stageId": "act21mini_03",
+          "occPer": "ALMOST"
+        },
+        {
+          "stageId": "act21mini_04",
+          "occPer": "ALMOST"
+        },
+        {
+          "stageId": "act42side_02",
+          "occPer": "USUAL"
+        },
+        {
           "stageId": "act42side_03",
           "occPer": "USUAL"
         },
@@ -126927,15 +126947,11 @@
           "occPer": "USUAL"
         },
         {
-          "stageId": "act42side_02",
+          "stageId": "act51side_01",
           "occPer": "USUAL"
         },
         {
           "stageId": "act51side_02",
-          "occPer": "USUAL"
-        },
-        {
-          "stageId": "act51side_01",
           "occPer": "USUAL"
         },
         {
@@ -126947,10 +126963,6 @@
           "occPer": "USUAL"
         },
         {
-          "stageId": "act20mini_01",
-          "occPer": "USUAL"
-        },
-        {
           "stageId": "act20mini_02",
           "occPer": "USUAL"
         },
@@ -126959,12 +126971,12 @@
           "occPer": "ALMOST"
         },
         {
-          "stageId": "act20mini_04",
-          "occPer": "ALMOST"
+          "stageId": "act20mini_01",
+          "occPer": "USUAL"
         },
         {
-          "stageId": "act49side_01",
-          "occPer": "USUAL"
+          "stageId": "act20mini_04",
+          "occPer": "ALMOST"
         },
         {
           "stageId": "act49side_02",
@@ -126972,6 +126984,10 @@
         },
         {
           "stageId": "act49side_03",
+          "occPer": "USUAL"
+        },
+        {
+          "stageId": "act49side_01",
           "occPer": "USUAL"
         },
         {
@@ -127011,6 +127027,10 @@
           "occPer": "USUAL"
         },
         {
+          "stageId": "act38side_01",
+          "occPer": "USUAL"
+        },
+        {
           "stageId": "act38side_02",
           "occPer": "USUAL"
         },
@@ -127019,15 +127039,7 @@
           "occPer": "USUAL"
         },
         {
-          "stageId": "act38side_01",
-          "occPer": "USUAL"
-        },
-        {
           "stageId": "act46side_03",
-          "occPer": "USUAL"
-        },
-        {
-          "stageId": "act46side_01",
           "occPer": "USUAL"
         },
         {
@@ -127035,7 +127047,11 @@
           "occPer": "USUAL"
         },
         {
-          "stageId": "act37side_03",
+          "stageId": "act46side_01",
+          "occPer": "USUAL"
+        },
+        {
+          "stageId": "act37side_01",
           "occPer": "USUAL"
         },
         {
@@ -127043,7 +127059,7 @@
           "occPer": "USUAL"
         },
         {
-          "stageId": "act37side_01",
+          "stageId": "act37side_03",
           "occPer": "USUAL"
         },
         {
@@ -127055,11 +127071,11 @@
           "occPer": "USUAL"
         },
         {
-          "stageId": "act44side_02",
+          "stageId": "act44side_01",
           "occPer": "USUAL"
         },
         {
-          "stageId": "act44side_01",
+          "stageId": "act44side_02",
           "occPer": "USUAL"
         },
         {
@@ -127083,11 +127099,11 @@
           "occPer": "ALMOST"
         },
         {
-          "stageId": "act19mini_01",
+          "stageId": "act19mini_02",
           "occPer": "USUAL"
         },
         {
-          "stageId": "act19mini_02",
+          "stageId": "act19mini_01",
           "occPer": "USUAL"
         },
         {
@@ -127099,11 +127115,11 @@
           "occPer": "USUAL"
         },
         {
-          "stageId": "act43side_02",
+          "stageId": "act43side_01",
           "occPer": "USUAL"
         },
         {
-          "stageId": "act43side_01",
+          "stageId": "act43side_02",
           "occPer": "USUAL"
         },
         {
@@ -127147,15 +127163,11 @@
           "occPer": "USUAL"
         },
         {
-          "stageId": "act30side_01",
-          "occPer": "USUAL"
-        },
-        {
           "stageId": "act30side_03",
           "occPer": "USUAL"
         },
         {
-          "stageId": "act29side_01",
+          "stageId": "act30side_01",
           "occPer": "USUAL"
         },
         {
@@ -127164,6 +127176,10 @@
         },
         {
           "stageId": "act29side_02",
+          "occPer": "USUAL"
+        },
+        {
+          "stageId": "act29side_01",
           "occPer": "USUAL"
         },
         {
@@ -127179,11 +127195,19 @@
           "occPer": "USUAL"
         },
         {
+          "stageId": "act28side_01",
+          "occPer": "USUAL"
+        },
+        {
           "stageId": "act28side_02",
           "occPer": "USUAL"
         },
         {
-          "stageId": "act28side_01",
+          "stageId": "act17mini_03",
+          "occPer": "ALMOST"
+        },
+        {
+          "stageId": "act17mini_01",
           "occPer": "USUAL"
         },
         {
@@ -127191,19 +127215,7 @@
           "occPer": "ALMOST"
         },
         {
-          "stageId": "act17mini_03",
-          "occPer": "ALMOST"
-        },
-        {
           "stageId": "act17mini_02",
-          "occPer": "USUAL"
-        },
-        {
-          "stageId": "act17mini_01",
-          "occPer": "USUAL"
-        },
-        {
-          "stageId": "act27side_01",
           "occPer": "USUAL"
         },
         {
@@ -127215,11 +127227,11 @@
           "occPer": "USUAL"
         },
         {
-          "stageId": "act26side_01",
+          "stageId": "act27side_01",
           "occPer": "USUAL"
         },
         {
-          "stageId": "act26side_02",
+          "stageId": "act26side_01",
           "occPer": "USUAL"
         },
         {
@@ -127227,11 +127239,11 @@
           "occPer": "USUAL"
         },
         {
-          "stageId": "act25side_02",
+          "stageId": "act26side_02",
           "occPer": "USUAL"
         },
         {
-          "stageId": "act25side_01",
+          "stageId": "act25side_02",
           "occPer": "USUAL"
         },
         {
@@ -127239,11 +127251,15 @@
           "occPer": "USUAL"
         },
         {
-          "stageId": "act17d0_02",
-          "occPer": "ALMOST"
+          "stageId": "act25side_01",
+          "occPer": "USUAL"
         },
         {
           "stageId": "act17d0_01",
+          "occPer": "ALMOST"
+        },
+        {
+          "stageId": "act17d0_02",
           "occPer": "ALMOST"
         },
         {
@@ -127251,15 +127267,11 @@
           "occPer": "ALWAYS"
         },
         {
-          "stageId": "act32side_01",
-          "occPer": "USUAL"
-        },
-        {
           "stageId": "act32side_02",
           "occPer": "USUAL"
         },
         {
-          "stageId": "act22side_02",
+          "stageId": "act32side_01",
           "occPer": "USUAL"
         },
         {
@@ -127267,11 +127279,11 @@
           "occPer": "USUAL"
         },
         {
-          "stageId": "act23side_03",
+          "stageId": "act22side_02",
           "occPer": "USUAL"
         },
         {
-          "stageId": "act23side_02",
+          "stageId": "act23side_03",
           "occPer": "USUAL"
         },
         {
@@ -127279,15 +127291,19 @@
           "occPer": "USUAL"
         },
         {
+          "stageId": "act23side_02",
+          "occPer": "USUAL"
+        },
+        {
+          "stageId": "act16mini_03",
+          "occPer": "ALMOST"
+        },
+        {
           "stageId": "act16mini_01",
           "occPer": "USUAL"
         },
         {
           "stageId": "act16mini_04",
-          "occPer": "ALMOST"
-        },
-        {
-          "stageId": "act16mini_03",
           "occPer": "ALMOST"
         },
         {
@@ -127303,20 +127319,20 @@
           "occPer": "USUAL"
         },
         {
-          "stageId": "act15mini_04",
-          "occPer": "ALMOST"
-        },
-        {
-          "stageId": "act15mini_03",
-          "occPer": "ALMOST"
-        },
-        {
           "stageId": "act15mini_01",
           "occPer": "USUAL"
         },
         {
           "stageId": "act15mini_02",
           "occPer": "USUAL"
+        },
+        {
+          "stageId": "act15mini_04",
+          "occPer": "ALMOST"
+        },
+        {
+          "stageId": "act15mini_03",
+          "occPer": "ALMOST"
         },
         {
           "stageId": "act20side_02",
@@ -127335,11 +127351,11 @@
           "occPer": "USUAL"
         },
         {
-          "stageId": "act16side_02",
+          "stageId": "act16side_03",
           "occPer": "USUAL"
         },
         {
-          "stageId": "act16side_03",
+          "stageId": "act16side_02",
           "occPer": "USUAL"
         },
         {
@@ -127367,15 +127383,11 @@
           "occPer": "USUAL"
         },
         {
-          "stageId": "act15side_01",
-          "occPer": "USUAL"
-        },
-        {
           "stageId": "act15side_03",
           "occPer": "USUAL"
         },
         {
-          "stageId": "act14side_01",
+          "stageId": "act15side_01",
           "occPer": "USUAL"
         },
         {
@@ -127387,11 +127399,11 @@
           "occPer": "USUAL"
         },
         {
-          "stageId": "act13side_01",
+          "stageId": "act14side_01",
           "occPer": "USUAL"
         },
         {
-          "stageId": "act13side_03",
+          "stageId": "act13side_01",
           "occPer": "USUAL"
         },
         {
@@ -127399,19 +127411,23 @@
           "occPer": "USUAL"
         },
         {
-          "stageId": "act13mini_03",
-          "occPer": "ALMOST"
+          "stageId": "act13side_03",
+          "occPer": "USUAL"
+        },
+        {
+          "stageId": "act13mini_01",
+          "occPer": "USUAL"
         },
         {
           "stageId": "act13mini_04",
           "occPer": "ALMOST"
         },
         {
-          "stageId": "act13mini_02",
-          "occPer": "USUAL"
+          "stageId": "act13mini_03",
+          "occPer": "ALMOST"
         },
         {
-          "stageId": "act13mini_01",
+          "stageId": "act13mini_02",
           "occPer": "USUAL"
         },
         {
@@ -127531,6 +127547,10 @@
       "itemType": "MATERIAL",
       "stageDropList": [
         {
+          "stageId": "act21mini_05",
+          "occPer": "ALWAYS"
+        },
+        {
           "stageId": "act42side_06",
           "occPer": "ALWAYS"
         },
@@ -127551,12 +127571,12 @@
           "occPer": "ALMOST"
         },
         {
-          "stageId": "act39side_04",
-          "occPer": "ALWAYS"
-        },
-        {
           "stageId": "act39side_05",
           "occPer": "ALMOST"
+        },
+        {
+          "stageId": "act39side_04",
+          "occPer": "ALWAYS"
         },
         {
           "stageId": "act47side_05",
@@ -127699,12 +127719,12 @@
           "occPer": "ALMOST"
         },
         {
-          "stageId": "act16d5_04",
-          "occPer": "ALMOST"
-        },
-        {
           "stageId": "act16d5_06",
           "occPer": "ALWAYS"
+        },
+        {
+          "stageId": "act16d5_04",
+          "occPer": "ALMOST"
         },
         {
           "stageId": "act15d0_04",
@@ -127793,6 +127813,10 @@
       "classifyType": "MATERIAL",
       "itemType": "MATERIAL",
       "stageDropList": [
+        {
+          "stageId": "act21mini_07",
+          "occPer": "USUAL"
+        },
         {
           "stageId": "act48side_06",
           "occPer": "ALWAYS"
@@ -128032,11 +128056,27 @@
       "itemType": "MATERIAL",
       "stageDropList": [
         {
-          "stageId": "act42side_03",
+          "stageId": "act21mini_01",
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act21mini_02",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act21mini_03",
+          "occPer": "USUAL"
+        },
+        {
+          "stageId": "act21mini_04",
+          "occPer": "USUAL"
+        },
+        {
           "stageId": "act42side_01",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act42side_03",
           "occPer": "OFTEN"
         },
         {
@@ -128044,11 +128084,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act51side_02",
+          "stageId": "act51side_01",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act51side_01",
+          "stageId": "act51side_02",
           "occPer": "OFTEN"
         },
         {
@@ -128076,15 +128116,15 @@
           "occPer": "USUAL"
         },
         {
-          "stageId": "act49side_01",
-          "occPer": "OFTEN"
-        },
-        {
           "stageId": "act49side_02",
           "occPer": "OFTEN"
         },
         {
           "stageId": "act49side_03",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act49side_01",
           "occPer": "OFTEN"
         },
         {
@@ -128100,11 +128140,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act48side_01",
+          "stageId": "act48side_02",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act48side_02",
+          "stageId": "act48side_01",
           "occPer": "OFTEN"
         },
         {
@@ -128116,11 +128156,15 @@
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act47side_01",
+          "occPer": "OFTEN"
+        },
+        {
           "stageId": "act47side_02",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act47side_01",
+          "stageId": "act38side_01",
           "occPer": "OFTEN"
         },
         {
@@ -128129,10 +128173,6 @@
         },
         {
           "stageId": "act38side_03",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act38side_01",
           "occPer": "OFTEN"
         },
         {
@@ -128148,7 +128188,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act37side_03",
+          "stageId": "act37side_01",
           "occPer": "OFTEN"
         },
         {
@@ -128156,15 +128196,15 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act37side_01",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act45side_02",
+          "stageId": "act37side_03",
           "occPer": "OFTEN"
         },
         {
           "stageId": "act45side_01",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act45side_02",
           "occPer": "OFTEN"
         },
         {
@@ -128176,20 +128216,16 @@
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act35side_01",
+          "occPer": "OFTEN"
+        },
+        {
           "stageId": "act35side_03",
           "occPer": "OFTEN"
         },
         {
           "stageId": "act35side_02",
           "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act35side_01",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act19mini_04",
-          "occPer": "USUAL"
         },
         {
           "stageId": "act19mini_03",
@@ -128202,6 +128238,10 @@
         {
           "stageId": "act19mini_02",
           "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act19mini_04",
+          "occPer": "USUAL"
         },
         {
           "stageId": "act34side_02",
@@ -128228,6 +128268,10 @@
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act18mini_04",
+          "occPer": "USUAL"
+        },
+        {
           "stageId": "act18mini_03",
           "occPer": "OFTEN"
         },
@@ -128238,10 +128282,6 @@
         {
           "stageId": "act18mini_01",
           "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act18mini_04",
-          "occPer": "USUAL"
         },
         {
           "stageId": "act31side_03",
@@ -128256,7 +128296,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act30side_03",
+          "stageId": "act30side_02",
           "occPer": "OFTEN"
         },
         {
@@ -128264,7 +128304,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act30side_02",
+          "stageId": "act30side_03",
           "occPer": "OFTEN"
         },
         {
@@ -128320,19 +128360,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act27side_01",
-          "occPer": "OFTEN"
-        },
-        {
           "stageId": "act27side_02",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act26side_02",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act26side_03",
+          "stageId": "act27side_01",
           "occPer": "OFTEN"
         },
         {
@@ -128340,7 +128372,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act25side_01",
+          "stageId": "act26side_03",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act26side_02",
           "occPer": "OFTEN"
         },
         {
@@ -128352,6 +128388,10 @@
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act25side_01",
+          "occPer": "OFTEN"
+        },
+        {
           "stageId": "act17d0_02",
           "occPer": "USUAL"
         },
@@ -128360,15 +128400,11 @@
           "occPer": "USUAL"
         },
         {
-          "stageId": "act32side_01",
-          "occPer": "OFTEN"
-        },
-        {
           "stageId": "act32side_02",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act22side_02",
+          "stageId": "act32side_01",
           "occPer": "OFTEN"
         },
         {
@@ -128376,11 +128412,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act23side_03",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act23side_02",
+          "stageId": "act22side_02",
           "occPer": "OFTEN"
         },
         {
@@ -128388,8 +128420,20 @@
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act23side_02",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act23side_03",
+          "occPer": "OFTEN"
+        },
+        {
           "stageId": "act16mini_04",
           "occPer": "USUAL"
+        },
+        {
+          "stageId": "act16mini_01",
+          "occPer": "OFTEN"
         },
         {
           "stageId": "act16mini_03",
@@ -128400,7 +128444,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act16mini_01",
+          "stageId": "act19side_02",
           "occPer": "OFTEN"
         },
         {
@@ -128408,7 +128452,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act19side_02",
+          "stageId": "act15mini_03",
+          "occPer": "USUAL"
+        },
+        {
+          "stageId": "act15mini_02",
           "occPer": "OFTEN"
         },
         {
@@ -128416,19 +128464,7 @@
           "occPer": "USUAL"
         },
         {
-          "stageId": "act15mini_03",
-          "occPer": "USUAL"
-        },
-        {
           "stageId": "act15mini_01",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act15mini_02",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act20side_01",
           "occPer": "OFTEN"
         },
         {
@@ -128436,7 +128472,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act18side_01",
+          "stageId": "act20side_01",
           "occPer": "OFTEN"
         },
         {
@@ -128444,7 +128480,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act16side_01",
+          "stageId": "act18side_01",
           "occPer": "OFTEN"
         },
         {
@@ -128456,15 +128492,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act14mini_04",
-          "occPer": "USUAL"
-        },
-        {
-          "stageId": "act14mini_03",
-          "occPer": "USUAL"
-        },
-        {
-          "stageId": "act14mini_02",
+          "stageId": "act16side_01",
           "occPer": "OFTEN"
         },
         {
@@ -128472,15 +128500,31 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act15side_03",
+          "stageId": "act14mini_02",
           "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act14mini_03",
+          "occPer": "USUAL"
+        },
+        {
+          "stageId": "act14mini_04",
+          "occPer": "USUAL"
         },
         {
           "stageId": "act15side_02",
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act15side_03",
+          "occPer": "OFTEN"
+        },
+        {
           "stageId": "act15side_01",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act14side_03",
           "occPer": "OFTEN"
         },
         {
@@ -128492,11 +128536,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act14side_03",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act13side_01",
+          "stageId": "act13side_02",
           "occPer": "OFTEN"
         },
         {
@@ -128504,7 +128544,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act13side_02",
+          "stageId": "act13side_01",
           "occPer": "OFTEN"
         },
         {
@@ -128524,31 +128564,39 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act12mini_04",
-          "occPer": "USUAL"
-        },
-        {
-          "stageId": "act12mini_03",
-          "occPer": "USUAL"
+          "stageId": "act12mini_01",
+          "occPer": "OFTEN"
         },
         {
           "stageId": "act12mini_02",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act12mini_01",
-          "occPer": "OFTEN"
+          "stageId": "act12mini_03",
+          "occPer": "USUAL"
+        },
+        {
+          "stageId": "act12mini_04",
+          "occPer": "USUAL"
         },
         {
           "stageId": "act11mini_03",
           "occPer": "ALWAYS"
         },
         {
+          "stageId": "act18d3_01",
+          "occPer": "USUAL"
+        },
+        {
           "stageId": "act18d3_02",
           "occPer": "USUAL"
         },
         {
-          "stageId": "act18d3_01",
+          "stageId": "act10mini_04",
+          "occPer": "USUAL"
+        },
+        {
+          "stageId": "act10mini_03",
           "occPer": "USUAL"
         },
         {
@@ -128558,14 +128606,6 @@
         {
           "stageId": "act10mini_02",
           "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act10mini_04",
-          "occPer": "USUAL"
-        },
-        {
-          "stageId": "act10mini_03",
-          "occPer": "USUAL"
         },
         {
           "stageId": "act16d5_01",
@@ -129151,6 +129191,22 @@
       "itemType": "MATERIAL",
       "stageDropList": [
         {
+          "stageId": "act21mini_01",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act21mini_02",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act21mini_03",
+          "occPer": "USUAL"
+        },
+        {
+          "stageId": "act21mini_04",
+          "occPer": "USUAL"
+        },
+        {
           "stageId": "act42side_01",
           "occPer": "OFTEN"
         },
@@ -129163,11 +129219,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act51side_02",
+          "stageId": "act51side_01",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act51side_01",
+          "stageId": "act51side_02",
           "occPer": "OFTEN"
         },
         {
@@ -129195,10 +129251,6 @@
           "occPer": "USUAL"
         },
         {
-          "stageId": "act49side_01",
-          "occPer": "OFTEN"
-        },
-        {
           "stageId": "act49side_02",
           "occPer": "OFTEN"
         },
@@ -129207,11 +129259,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act40side_01",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act40side_02",
+          "stageId": "act49side_01",
           "occPer": "OFTEN"
         },
         {
@@ -129219,11 +129267,19 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act48side_01",
+          "stageId": "act40side_02",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act40side_01",
           "occPer": "OFTEN"
         },
         {
           "stageId": "act48side_02",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act48side_01",
           "occPer": "OFTEN"
         },
         {
@@ -129235,15 +129291,15 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act47side_02",
-          "occPer": "OFTEN"
-        },
-        {
           "stageId": "act47side_01",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act38side_03",
+          "stageId": "act47side_02",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act38side_01",
           "occPer": "OFTEN"
         },
         {
@@ -129251,7 +129307,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act38side_01",
+          "stageId": "act38side_03",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act46side_03",
           "occPer": "OFTEN"
         },
         {
@@ -129260,10 +129320,6 @@
         },
         {
           "stageId": "act46side_02",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act46side_03",
           "occPer": "OFTEN"
         },
         {
@@ -129295,16 +129351,20 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act35side_03",
+          "stageId": "act35side_01",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act35side_01",
+          "stageId": "act35side_03",
           "occPer": "OFTEN"
         },
         {
           "stageId": "act35side_02",
           "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act19mini_03",
+          "occPer": "USUAL"
         },
         {
           "stageId": "act19mini_01",
@@ -129313,10 +129373,6 @@
         {
           "stageId": "act19mini_02",
           "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act19mini_03",
-          "occPer": "USUAL"
         },
         {
           "stageId": "act19mini_04",
@@ -129347,6 +129403,10 @@
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act18mini_04",
+          "occPer": "USUAL"
+        },
+        {
           "stageId": "act18mini_03",
           "occPer": "OFTEN"
         },
@@ -129357,10 +129417,6 @@
         {
           "stageId": "act18mini_01",
           "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act18mini_04",
-          "occPer": "USUAL"
         },
         {
           "stageId": "act31side_03",
@@ -129375,15 +129431,19 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act30side_02",
-          "occPer": "OFTEN"
-        },
-        {
           "stageId": "act30side_03",
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act30side_02",
+          "occPer": "OFTEN"
+        },
+        {
           "stageId": "act30side_01",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act29side_01",
           "occPer": "OFTEN"
         },
         {
@@ -129392,10 +129452,6 @@
         },
         {
           "stageId": "act29side_02",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act29side_01",
           "occPer": "OFTEN"
         },
         {
@@ -129419,6 +129475,10 @@
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act17mini_04",
+          "occPer": "USUAL"
+        },
+        {
           "stageId": "act17mini_03",
           "occPer": "USUAL"
         },
@@ -129429,10 +129489,6 @@
         {
           "stageId": "act17mini_01",
           "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act17mini_04",
-          "occPer": "USUAL"
         },
         {
           "stageId": "act27side_03",
@@ -129447,6 +129503,10 @@
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act26side_01",
+          "occPer": "OFTEN"
+        },
+        {
           "stageId": "act26side_03",
           "occPer": "OFTEN"
         },
@@ -129455,15 +129515,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act26side_01",
-          "occPer": "OFTEN"
-        },
-        {
           "stageId": "act25side_03",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act25side_01",
           "occPer": "OFTEN"
         },
         {
@@ -129471,11 +129523,15 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act17d0_01",
-          "occPer": "USUAL"
+          "stageId": "act25side_01",
+          "occPer": "OFTEN"
         },
         {
           "stageId": "act17d0_02",
+          "occPer": "USUAL"
+        },
+        {
+          "stageId": "act17d0_01",
           "occPer": "USUAL"
         },
         {
@@ -129495,7 +129551,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act23side_03",
+          "stageId": "act23side_01",
           "occPer": "OFTEN"
         },
         {
@@ -129503,7 +129559,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act23side_01",
+          "stageId": "act23side_03",
           "occPer": "OFTEN"
         },
         {
@@ -129511,19 +129567,15 @@
           "occPer": "USUAL"
         },
         {
-          "stageId": "act16mini_04",
-          "occPer": "USUAL"
-        },
-        {
           "stageId": "act16mini_01",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act16mini_02",
-          "occPer": "OFTEN"
+          "stageId": "act16mini_04",
+          "occPer": "USUAL"
         },
         {
-          "stageId": "act19side_01",
+          "stageId": "act16mini_02",
           "occPer": "OFTEN"
         },
         {
@@ -129531,8 +129583,12 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act15mini_01",
+          "stageId": "act19side_01",
           "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act15mini_03",
+          "occPer": "USUAL"
         },
         {
           "stageId": "act15mini_02",
@@ -129543,8 +129599,8 @@
           "occPer": "USUAL"
         },
         {
-          "stageId": "act15mini_03",
-          "occPer": "USUAL"
+          "stageId": "act15mini_01",
+          "occPer": "OFTEN"
         },
         {
           "stageId": "act20side_02",
@@ -129563,6 +129619,10 @@
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act16side_01",
+          "occPer": "OFTEN"
+        },
+        {
           "stageId": "act16side_03",
           "occPer": "OFTEN"
         },
@@ -129571,7 +129631,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act16side_01",
+          "stageId": "act14mini_01",
           "occPer": "OFTEN"
         },
         {
@@ -129579,19 +129639,11 @@
           "occPer": "USUAL"
         },
         {
-          "stageId": "act14mini_02",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act14mini_01",
-          "occPer": "OFTEN"
-        },
-        {
           "stageId": "act14mini_03",
           "occPer": "USUAL"
         },
         {
-          "stageId": "act15side_01",
+          "stageId": "act14mini_02",
           "occPer": "OFTEN"
         },
         {
@@ -129600,6 +129652,10 @@
         },
         {
           "stageId": "act15side_02",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act15side_01",
           "occPer": "OFTEN"
         },
         {
@@ -129615,6 +129671,10 @@
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act13side_03",
+          "occPer": "OFTEN"
+        },
+        {
           "stageId": "act13side_02",
           "occPer": "OFTEN"
         },
@@ -129623,7 +129683,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act13side_03",
+          "stageId": "act13mini_02",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act13mini_01",
           "occPer": "OFTEN"
         },
         {
@@ -129635,23 +129699,11 @@
           "occPer": "USUAL"
         },
         {
-          "stageId": "act13mini_02",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act13mini_01",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act12mini_03",
+          "stageId": "act12mini_04",
           "occPer": "USUAL"
         },
         {
-          "stageId": "act12mini_01",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act12mini_04",
+          "stageId": "act12mini_03",
           "occPer": "USUAL"
         },
         {
@@ -129659,19 +129711,23 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act11mini_01",
-          "occPer": "ALMOST"
+          "stageId": "act12mini_01",
+          "occPer": "OFTEN"
         },
         {
           "stageId": "act11mini_03",
           "occPer": "ALWAYS"
         },
         {
-          "stageId": "act18d3_01",
-          "occPer": "USUAL"
+          "stageId": "act11mini_01",
+          "occPer": "ALMOST"
         },
         {
           "stageId": "act18d3_02",
+          "occPer": "USUAL"
+        },
+        {
+          "stageId": "act18d3_01",
           "occPer": "USUAL"
         },
         {
@@ -130262,6 +130318,22 @@
       "itemType": "MATERIAL",
       "stageDropList": [
         {
+          "stageId": "act21mini_01",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act21mini_02",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act21mini_03",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act21mini_04",
+          "occPer": "OFTEN"
+        },
+        {
           "stageId": "act42side_01",
           "occPer": "OFTEN"
         },
@@ -130274,11 +130346,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act51side_02",
+          "stageId": "act51side_01",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act51side_01",
+          "stageId": "act51side_02",
           "occPer": "OFTEN"
         },
         {
@@ -130306,10 +130378,6 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act49side_01",
-          "occPer": "OFTEN"
-        },
-        {
           "stageId": "act49side_02",
           "occPer": "OFTEN"
         },
@@ -130318,11 +130386,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act40side_01",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act40side_02",
+          "stageId": "act49side_01",
           "occPer": "OFTEN"
         },
         {
@@ -130330,11 +130394,19 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act48side_01",
+          "stageId": "act40side_02",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act40side_01",
           "occPer": "OFTEN"
         },
         {
           "stageId": "act48side_02",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act48side_01",
           "occPer": "OFTEN"
         },
         {
@@ -130346,15 +130418,15 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act47side_02",
-          "occPer": "OFTEN"
-        },
-        {
           "stageId": "act47side_01",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act38side_03",
+          "stageId": "act47side_02",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act38side_01",
           "occPer": "OFTEN"
         },
         {
@@ -130362,7 +130434,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act38side_01",
+          "stageId": "act38side_03",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act46side_03",
           "occPer": "OFTEN"
         },
         {
@@ -130371,10 +130447,6 @@
         },
         {
           "stageId": "act46side_02",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act46side_03",
           "occPer": "OFTEN"
         },
         {
@@ -130406,15 +130478,19 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act35side_03",
-          "occPer": "OFTEN"
-        },
-        {
           "stageId": "act35side_01",
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act35side_03",
+          "occPer": "OFTEN"
+        },
+        {
           "stageId": "act35side_02",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act19mini_03",
           "occPer": "OFTEN"
         },
         {
@@ -130423,10 +130499,6 @@
         },
         {
           "stageId": "act19mini_02",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act19mini_03",
           "occPer": "OFTEN"
         },
         {
@@ -130458,6 +130530,10 @@
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act18mini_04",
+          "occPer": "OFTEN"
+        },
+        {
           "stageId": "act18mini_03",
           "occPer": "OFTEN"
         },
@@ -130467,10 +130543,6 @@
         },
         {
           "stageId": "act18mini_01",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act18mini_04",
           "occPer": "OFTEN"
         },
         {
@@ -130486,15 +130558,19 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act30side_02",
-          "occPer": "OFTEN"
-        },
-        {
           "stageId": "act30side_03",
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act30side_02",
+          "occPer": "OFTEN"
+        },
+        {
           "stageId": "act30side_01",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act29side_01",
           "occPer": "OFTEN"
         },
         {
@@ -130503,10 +130579,6 @@
         },
         {
           "stageId": "act29side_02",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act29side_01",
           "occPer": "OFTEN"
         },
         {
@@ -130530,6 +130602,10 @@
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act17mini_04",
+          "occPer": "OFTEN"
+        },
+        {
           "stageId": "act17mini_03",
           "occPer": "OFTEN"
         },
@@ -130539,10 +130615,6 @@
         },
         {
           "stageId": "act17mini_01",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act17mini_04",
           "occPer": "OFTEN"
         },
         {
@@ -130558,6 +130630,10 @@
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act26side_01",
+          "occPer": "OFTEN"
+        },
+        {
           "stageId": "act26side_03",
           "occPer": "OFTEN"
         },
@@ -130566,15 +130642,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act26side_01",
-          "occPer": "OFTEN"
-        },
-        {
           "stageId": "act25side_03",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act25side_01",
           "occPer": "OFTEN"
         },
         {
@@ -130582,11 +130650,15 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act17d0_01",
+          "stageId": "act25side_01",
           "occPer": "OFTEN"
         },
         {
           "stageId": "act17d0_02",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act17d0_01",
           "occPer": "OFTEN"
         },
         {
@@ -130606,7 +130678,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act23side_03",
+          "stageId": "act23side_01",
           "occPer": "OFTEN"
         },
         {
@@ -130614,7 +130686,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act23side_01",
+          "stageId": "act23side_03",
           "occPer": "OFTEN"
         },
         {
@@ -130622,11 +130694,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act16mini_04",
+          "stageId": "act16mini_01",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act16mini_01",
+          "stageId": "act16mini_04",
           "occPer": "OFTEN"
         },
         {
@@ -130634,15 +130706,15 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act19side_01",
-          "occPer": "OFTEN"
-        },
-        {
           "stageId": "act19side_02",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act15mini_01",
+          "stageId": "act19side_01",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act15mini_03",
           "occPer": "OFTEN"
         },
         {
@@ -130654,7 +130726,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act15mini_03",
+          "stageId": "act15mini_01",
           "occPer": "OFTEN"
         },
         {
@@ -130674,6 +130746,10 @@
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act16side_01",
+          "occPer": "OFTEN"
+        },
+        {
           "stageId": "act16side_03",
           "occPer": "OFTEN"
         },
@@ -130682,7 +130758,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act16side_01",
+          "stageId": "act14mini_01",
           "occPer": "OFTEN"
         },
         {
@@ -130690,19 +130766,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act14mini_02",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act14mini_01",
-          "occPer": "OFTEN"
-        },
-        {
           "stageId": "act14mini_03",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act15side_01",
+          "stageId": "act14mini_02",
           "occPer": "OFTEN"
         },
         {
@@ -130711,6 +130779,10 @@
         },
         {
           "stageId": "act15side_02",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act15side_01",
           "occPer": "OFTEN"
         },
         {
@@ -130726,23 +130798,15 @@
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act13side_03",
+          "occPer": "OFTEN"
+        },
+        {
           "stageId": "act13side_02",
           "occPer": "OFTEN"
         },
         {
           "stageId": "act13side_01",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act13side_03",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act13mini_04",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act13mini_03",
           "occPer": "OFTEN"
         },
         {
@@ -130754,11 +130818,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act12mini_03",
+          "stageId": "act13mini_04",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act12mini_01",
+          "stageId": "act13mini_03",
           "occPer": "OFTEN"
         },
         {
@@ -130766,23 +130830,31 @@
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act12mini_03",
+          "occPer": "OFTEN"
+        },
+        {
           "stageId": "act12mini_02",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act11mini_02",
-          "occPer": "USUAL"
+          "stageId": "act12mini_01",
+          "occPer": "OFTEN"
         },
         {
           "stageId": "act11mini_04",
           "occPer": "ALMOST"
         },
         {
-          "stageId": "act18d3_01",
-          "occPer": "OFTEN"
+          "stageId": "act11mini_02",
+          "occPer": "USUAL"
         },
         {
           "stageId": "act18d3_02",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act18d3_01",
           "occPer": "OFTEN"
         },
         {
@@ -131113,6 +131185,10 @@
       "itemType": "MATERIAL",
       "stageDropList": [
         {
+          "stageId": "act21mini_08",
+          "occPer": "USUAL"
+        },
+        {
           "stageId": "act48side_07",
           "occPer": "USUAL"
         },
@@ -131365,6 +131441,22 @@
       "itemType": "MATERIAL",
       "stageDropList": [
         {
+          "stageId": "act21mini_01",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act21mini_02",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act21mini_03",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act21mini_04",
+          "occPer": "OFTEN"
+        },
+        {
           "stageId": "act42side_01",
           "occPer": "OFTEN"
         },
@@ -131377,11 +131469,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act51side_02",
+          "stageId": "act51side_01",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act51side_01",
+          "stageId": "act51side_02",
           "occPer": "OFTEN"
         },
         {
@@ -131409,11 +131501,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act49side_01",
+          "stageId": "act49side_02",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act49side_02",
+          "stageId": "act49side_01",
           "occPer": "OFTEN"
         },
         {
@@ -131421,11 +131513,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act40side_01",
+          "stageId": "act40side_02",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act40side_02",
+          "stageId": "act40side_01",
           "occPer": "OFTEN"
         },
         {
@@ -131433,11 +131525,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act48side_01",
+          "stageId": "act48side_02",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act48side_02",
+          "stageId": "act48side_01",
           "occPer": "OFTEN"
         },
         {
@@ -131449,11 +131541,15 @@
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act47side_01",
+          "occPer": "OFTEN"
+        },
+        {
           "stageId": "act47side_02",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act47side_01",
+          "stageId": "act38side_01",
           "occPer": "OFTEN"
         },
         {
@@ -131465,14 +131561,6 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act38side_01",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act46side_01",
-          "occPer": "OFTEN"
-        },
-        {
           "stageId": "act46side_02",
           "occPer": "OFTEN"
         },
@@ -131481,11 +131569,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act37side_01",
+          "stageId": "act46side_01",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act37side_02",
+          "stageId": "act37side_01",
           "occPer": "OFTEN"
         },
         {
@@ -131493,11 +131581,15 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act45side_01",
+          "stageId": "act37side_02",
           "occPer": "OFTEN"
         },
         {
           "stageId": "act45side_02",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act45side_01",
           "occPer": "OFTEN"
         },
         {
@@ -131509,6 +131601,10 @@
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act35side_02",
+          "occPer": "OFTEN"
+        },
+        {
           "stageId": "act35side_03",
           "occPer": "OFTEN"
         },
@@ -131517,15 +131613,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act35side_02",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act19mini_01",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act19mini_02",
+          "stageId": "act19mini_04",
           "occPer": "OFTEN"
         },
         {
@@ -131533,7 +131621,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act19mini_04",
+          "stageId": "act19mini_02",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act19mini_01",
           "occPer": "OFTEN"
         },
         {
@@ -131553,15 +131645,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act33side_02",
-          "occPer": "OFTEN"
-        },
-        {
           "stageId": "act33side_01",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act18mini_03",
+          "stageId": "act33side_02",
           "occPer": "OFTEN"
         },
         {
@@ -131569,19 +131657,23 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act18mini_01",
-          "occPer": "OFTEN"
-        },
-        {
           "stageId": "act18mini_04",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act31side_03",
+          "stageId": "act18mini_03",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act18mini_01",
           "occPer": "OFTEN"
         },
         {
           "stageId": "act31side_02",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act31side_03",
           "occPer": "OFTEN"
         },
         {
@@ -131613,11 +131705,15 @@
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act36side_01",
+          "occPer": "OFTEN"
+        },
+        {
           "stageId": "act36side_02",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act36side_01",
+          "stageId": "act28side_01",
           "occPer": "OFTEN"
         },
         {
@@ -131629,7 +131725,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act28side_01",
+          "stageId": "act17mini_04",
           "occPer": "OFTEN"
         },
         {
@@ -131645,14 +131741,6 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act17mini_04",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act27side_03",
-          "occPer": "OFTEN"
-        },
-        {
           "stageId": "act27side_02",
           "occPer": "OFTEN"
         },
@@ -131661,7 +131749,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act26side_03",
+          "stageId": "act27side_03",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act26side_01",
           "occPer": "OFTEN"
         },
         {
@@ -131669,7 +131761,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act26side_01",
+          "stageId": "act26side_03",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act25side_02",
           "occPer": "OFTEN"
         },
         {
@@ -131678,10 +131774,6 @@
         },
         {
           "stageId": "act25side_01",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act25side_02",
           "occPer": "OFTEN"
         },
         {
@@ -131701,11 +131793,15 @@
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act22side_01",
+          "occPer": "OFTEN"
+        },
+        {
           "stageId": "act22side_02",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act22side_01",
+          "stageId": "act23side_01",
           "occPer": "OFTEN"
         },
         {
@@ -131717,7 +131813,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act23side_01",
+          "stageId": "act16mini_04",
           "occPer": "OFTEN"
         },
         {
@@ -131733,10 +131829,6 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act16mini_04",
-          "occPer": "OFTEN"
-        },
-        {
           "stageId": "act19side_02",
           "occPer": "OFTEN"
         },
@@ -131745,11 +131837,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act15mini_04",
+          "stageId": "act15mini_03",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act15mini_03",
+          "stageId": "act15mini_04",
           "occPer": "OFTEN"
         },
         {
@@ -131781,15 +131873,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act16side_02",
-          "occPer": "OFTEN"
-        },
-        {
           "stageId": "act16side_03",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act14mini_04",
+          "stageId": "act16side_02",
           "occPer": "OFTEN"
         },
         {
@@ -131797,7 +131885,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act14mini_02",
+          "stageId": "act14mini_04",
           "occPer": "OFTEN"
         },
         {
@@ -131805,15 +131893,19 @@
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act14mini_02",
+          "occPer": "OFTEN"
+        },
+        {
           "stageId": "act15side_03",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act15side_01",
+          "stageId": "act15side_02",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act15side_02",
+          "stageId": "act15side_01",
           "occPer": "OFTEN"
         },
         {
@@ -131829,23 +131921,15 @@
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act13side_03",
+          "occPer": "OFTEN"
+        },
+        {
           "stageId": "act13side_02",
           "occPer": "OFTEN"
         },
         {
           "stageId": "act13side_01",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act13side_03",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act13mini_04",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act13mini_03",
           "occPer": "OFTEN"
         },
         {
@@ -131857,11 +131941,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act12mini_03",
+          "stageId": "act13mini_04",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act12mini_01",
+          "stageId": "act13mini_03",
           "occPer": "OFTEN"
         },
         {
@@ -131869,7 +131953,15 @@
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act12mini_03",
+          "occPer": "OFTEN"
+        },
+        {
           "stageId": "act12mini_02",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act12mini_01",
           "occPer": "OFTEN"
         },
         {
@@ -131877,11 +131969,11 @@
           "occPer": "USUAL"
         },
         {
-          "stageId": "act18d3_01",
+          "stageId": "act18d3_02",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act18d3_02",
+          "stageId": "act18d3_01",
           "occPer": "OFTEN"
         },
         {
@@ -132488,6 +132580,26 @@
       "itemType": "MATERIAL",
       "stageDropList": [
         {
+          "stageId": "act21mini_01",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act21mini_02",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act21mini_03",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act21mini_04",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act42side_02",
+          "occPer": "OFTEN"
+        },
+        {
           "stageId": "act42side_03",
           "occPer": "OFTEN"
         },
@@ -132496,15 +132608,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act42side_02",
+          "stageId": "act51side_01",
           "occPer": "OFTEN"
         },
         {
           "stageId": "act51side_02",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act51side_01",
           "occPer": "OFTEN"
         },
         {
@@ -132516,10 +132624,6 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act20mini_01",
-          "occPer": "OFTEN"
-        },
-        {
           "stageId": "act20mini_02",
           "occPer": "OFTEN"
         },
@@ -132528,11 +132632,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act20mini_04",
+          "stageId": "act20mini_01",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act49side_01",
+          "stageId": "act20mini_04",
           "occPer": "OFTEN"
         },
         {
@@ -132541,6 +132645,10 @@
         },
         {
           "stageId": "act49side_03",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act49side_01",
           "occPer": "OFTEN"
         },
         {
@@ -132580,6 +132688,10 @@
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act38side_01",
+          "occPer": "OFTEN"
+        },
+        {
           "stageId": "act38side_02",
           "occPer": "OFTEN"
         },
@@ -132588,15 +132700,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act38side_01",
-          "occPer": "OFTEN"
-        },
-        {
           "stageId": "act46side_03",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act46side_01",
           "occPer": "OFTEN"
         },
         {
@@ -132604,7 +132708,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act37side_03",
+          "stageId": "act46side_01",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act37side_01",
           "occPer": "OFTEN"
         },
         {
@@ -132612,7 +132720,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act37side_01",
+          "stageId": "act37side_03",
           "occPer": "OFTEN"
         },
         {
@@ -132624,11 +132732,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act44side_02",
+          "stageId": "act44side_01",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act44side_01",
+          "stageId": "act44side_02",
           "occPer": "OFTEN"
         },
         {
@@ -132652,11 +132760,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act19mini_01",
+          "stageId": "act19mini_02",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act19mini_02",
+          "stageId": "act19mini_01",
           "occPer": "OFTEN"
         },
         {
@@ -132668,11 +132776,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act43side_02",
+          "stageId": "act43side_01",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act43side_01",
+          "stageId": "act43side_02",
           "occPer": "OFTEN"
         },
         {
@@ -132716,19 +132824,19 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act30side_01",
-          "occPer": "OFTEN"
-        },
-        {
           "stageId": "act30side_03",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act29side_01",
+          "stageId": "act30side_01",
           "occPer": "OFTEN"
         },
         {
           "stageId": "act29side_03",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act29side_01",
           "occPer": "OFTEN"
         },
         {
@@ -132744,7 +132852,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act28side_03",
+          "stageId": "act28side_01",
           "occPer": "OFTEN"
         },
         {
@@ -132752,11 +132860,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act28side_01",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act17mini_04",
+          "stageId": "act28side_03",
           "occPer": "OFTEN"
         },
         {
@@ -132764,11 +132868,19 @@
           "occPer": "OFTEN"
         },
         {
+          "stageId": "act17mini_01",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act17mini_04",
+          "occPer": "OFTEN"
+        },
+        {
           "stageId": "act17mini_02",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act17mini_01",
+          "stageId": "act27side_02",
           "occPer": "OFTEN"
         },
         {
@@ -132780,7 +132892,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act27side_02",
+          "stageId": "act26side_02",
           "occPer": "OFTEN"
         },
         {
@@ -132792,7 +132904,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act26side_02",
+          "stageId": "act25side_03",
           "occPer": "OFTEN"
         },
         {
@@ -132801,10 +132913,6 @@
         },
         {
           "stageId": "act25side_01",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act25side_03",
           "occPer": "OFTEN"
         },
         {
@@ -132836,11 +132944,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act23side_02",
+          "stageId": "act23side_01",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act23side_01",
+          "stageId": "act23side_02",
           "occPer": "OFTEN"
         },
         {
@@ -132848,7 +132956,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act16mini_04",
+          "stageId": "act16mini_02",
           "occPer": "OFTEN"
         },
         {
@@ -132856,15 +132964,15 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act16mini_02",
-          "occPer": "OFTEN"
-        },
-        {
-          "stageId": "act19side_01",
+          "stageId": "act16mini_04",
           "occPer": "OFTEN"
         },
         {
           "stageId": "act19side_02",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act19side_01",
           "occPer": "OFTEN"
         },
         {
@@ -132876,15 +132984,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act15mini_01",
-          "occPer": "OFTEN"
-        },
-        {
           "stageId": "act15mini_02",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act20side_01",
+          "stageId": "act15mini_01",
           "occPer": "OFTEN"
         },
         {
@@ -132892,11 +132996,15 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act18side_01",
+          "stageId": "act20side_01",
           "occPer": "OFTEN"
         },
         {
           "stageId": "act18side_02",
+          "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act18side_01",
           "occPer": "OFTEN"
         },
         {
@@ -132952,7 +133060,7 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act13side_01",
+          "stageId": "act13side_02",
           "occPer": "OFTEN"
         },
         {
@@ -132960,11 +133068,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act13side_02",
+          "stageId": "act13side_01",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act13mini_03",
+          "stageId": "act13mini_01",
           "occPer": "OFTEN"
         },
         {
@@ -132972,11 +133080,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act13mini_02",
+          "stageId": "act13mini_03",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act13mini_01",
+          "stageId": "act13mini_02",
           "occPer": "OFTEN"
         },
         {
@@ -133096,6 +133204,10 @@
       "itemType": "MATERIAL",
       "stageDropList": [
         {
+          "stageId": "act21mini_06",
+          "occPer": "ALMOST"
+        },
+        {
           "stageId": "act42side_05",
           "occPer": "USUAL"
         },
@@ -133192,11 +133304,11 @@
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act25side_04",
+          "stageId": "act25side_07",
           "occPer": "OFTEN"
         },
         {
-          "stageId": "act25side_07",
+          "stageId": "act25side_04",
           "occPer": "OFTEN"
         },
         {
@@ -133220,12 +133332,12 @@
           "occPer": "ALMOST"
         },
         {
-          "stageId": "act19side_03",
-          "occPer": "USUAL"
-        },
-        {
           "stageId": "act19side_05",
           "occPer": "OFTEN"
+        },
+        {
+          "stageId": "act19side_03",
+          "occPer": "USUAL"
         },
         {
           "stageId": "act20side_04",
